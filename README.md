@@ -1,2 +1,3 @@
 # Assignment-1
-Lesson 1-6 summary
+GROUP 1 B
+IT for statistics-lesson1-6
